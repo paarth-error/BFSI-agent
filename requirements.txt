@@ -1,0 +1,32 @@
+# Zero-Touch BFSI Client Onboarding System
+# Python 3.10+
+
+# ── Core LangChain ────────────────────────────────────────────────────────────
+langchain>=0.2.0
+langchain-community>=0.2.0
+langchain-core>=0.2.0
+
+# ── Local LLM (Ollama) ────────────────────────────────────────────────────────
+# Ollama server must be installed separately: https://ollama.com/download
+# Pull model: ollama pull phi3   OR   ollama pull llama3
+
+# ── Embeddings ────────────────────────────────────────────────────────────────
+sentence-transformers>=2.7.0
+torch>=2.0.0          # CPU-only is fine; avoids GPU requirement
+
+# ── Vector Store ─────────────────────────────────────────────────────────────
+chromadb>=0.5.0
+
+# ── OCR & Document Extraction ─────────────────────────────────────────────────
+pytesseract>=0.3.10   # Requires system package: sudo apt install tesseract-ocr
+Pillow>=10.0.0
+pdfplumber>=0.11.0
+
+# ── Audio Transcription ───────────────────────────────────────────────────────
+faster-whisper>=1.0.0
+
+# ── Frontend ──────────────────────────────────────────────────────────────────
+streamlit>=1.35.0
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+python-dotenv>=1.0.0  # optional: load .env for OLLAMA_MODEL etc.

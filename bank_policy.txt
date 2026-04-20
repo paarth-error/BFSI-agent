@@ -1,0 +1,182 @@
+BANK ONBOARDING POLICY DOCUMENT
+Version: 3.2 | Effective Date: 01-Apr-2024
+Regulatory Basis: RBI KYC Master Directions 2016 (Updated 2024), PMLA 2002, FATF Guidelines
+
+========================================================
+SECTION 1: INDIVIDUAL CLIENT ONBOARDING – KYC REQUIREMENTS
+========================================================
+
+1.1 MANDATORY IDENTITY DOCUMENTS (Any ONE from List A)
+- Aadhaar Card (UIDAI): Must display 12-digit UID, name, DOB, address, and photograph.
+  Masked Aadhaar is acceptable only if the last 4 digits are visible.
+- PAN Card (Income Tax Dept): Mandatory for accounts with annual transactions exceeding INR 50,000.
+  PAN format: AAAAA9999A (5 letters + 4 digits + 1 letter). Must be legible.
+- Passport: Acceptable for both identity and address proof. Expiry date must be > 6 months from onboarding.
+- Voter ID (EPIC): Issued by Election Commission. EPIC number and photo must be clearly visible.
+- Driving Licence: Must be valid and not expired at time of submission.
+
+1.2 MANDATORY ADDRESS PROOF (Any ONE from List B)
+- Aadhaar Card (if not used in List A)
+- Utility Bill (Electricity/Gas/Water) not older than 3 months.
+- Bank Statement with address, not older than 3 months.
+- Registered Rent Agreement (for tenants).
+- Property Tax Receipt not older than 1 year.
+
+1.3 PHOTOGRAPH
+- One recent passport-sized colour photograph mandatory.
+- Photograph must be less than 3 months old.
+
+1.4 MANDATORY FINANCIAL DOCUMENT
+- Form 60 or PAN is mandatory for all individual accounts per Section 139A of Income Tax Act.
+
+1.5 ADDITIONAL REQUIREMENTS FOR NRI ACCOUNTS
+- Overseas address proof required.
+- FEMA declaration mandatory.
+- Certified copy of passport and visa.
+
+1.6 REJECTION CRITERIA – INDIVIDUAL
+- Document expired at the time of application.
+- Name mismatch across documents (more than minor spelling variation).
+- Photograph not matching the applicant.
+- Aadhaar not linked to mobile (for digital onboarding).
+- Documents from a blacklisted jurisdiction (FATF high-risk countries).
+- Any document showing signs of tampering, forgery, or digital alteration.
+
+1.7 MANUAL REVIEW TRIGGERS – INDIVIDUAL
+- PEP (Politically Exposed Person) flag.
+- Annual income declared exceeds INR 1 Crore without supporting ITR.
+- Frequent address changes in the last 12 months.
+- Occupation classified as High Risk (e.g., arms dealer, cryptocurrency trader).
+- Customer is on Adverse Media / Sanction Screening watchlist.
+
+========================================================
+SECTION 2: CORPORATE CLIENT ONBOARDING – KYC REQUIREMENTS
+========================================================
+
+2.1 MANDATORY ENTITY DOCUMENTS
+- Certificate of Incorporation (CoI) issued by MCA/ROC. Must contain CIN (Corporate Identification Number).
+- Memorandum of Association (MoA) and Articles of Association (AoA).
+- GST Registration Certificate (GSTIN): 15-digit alphanumeric number.
+  Format: 2-digit State Code + 10-digit PAN + 1-digit Entity + 1-digit Z + 1-digit check digit.
+- MSME/Udyam Registration Certificate (if applicable).
+- Partnership Deed (for LLPs and partnership firms).
+
+2.2 BENEFICIAL OWNERSHIP & CONTROL
+- Board Resolution authorising account opening and nominating authorised signatories.
+- List of Directors / Partners with DIN (Director Identification Number).
+- Beneficial Owner declaration: Any individual owning ≥ 25% equity or voting rights.
+- UBO (Ultimate Beneficial Owner) form must be submitted if complex ownership structures exist.
+
+2.3 AUTHORISED SIGNATORY KYC
+- Individual KYC (per Section 1) for ALL authorised signatories.
+- Power of Attorney document if signatory is not a director.
+
+2.4 FINANCIAL DOCUMENTS
+- Last 2 years Audited Financial Statements (Balance Sheet, P&L).
+- Last 6 months Bank Statement from existing banker.
+- Board Resolution specifying transaction limits.
+
+2.5 REJECTION CRITERIA – CORPORATE
+- GSTIN suspended or cancelled by tax authorities.
+- Company struck off from MCA database.
+- Director/Promoter on RBI Defaulter List or CIBIL commercial defaulter list.
+- Shell company flags: No physical address, no employees, circular ownership structure.
+- Mismatch between GSTIN name and Certificate of Incorporation name.
+- Board Resolution not signed by the required quorum of directors.
+- Documents signed by an individual not listed as authorised signatory.
+
+2.6 MANUAL REVIEW TRIGGERS – CORPORATE
+- Company incorporated within last 3 months (new entity risk).
+- Transactions involve FATF high-risk jurisdictions.
+- Beneficial Owner is a PEP.
+- Turnover projected > INR 10 Crore in first year without track record.
+- Multiple accounts at different banks flagged for suspicious activity.
+
+========================================================
+SECTION 3: AUDIO CONSENT REQUIREMENTS
+========================================================
+
+3.1 MANDATORY VERBAL CONSENT ELEMENTS
+All audio consent recordings must contain the following elements, clearly stated:
+- Customer's full name as per KYC documents.
+- Customer's date of birth.
+- Last 4 digits of Aadhaar or PAN number.
+- Explicit consent statement: "I agree to open an account with [Bank Name] and I have read and understood the terms and conditions."
+- Date and time of consent (stated verbally or captured as metadata).
+- Confirmation of correct mobile number linked to Aadhaar.
+
+3.2 AUDIO QUALITY STANDARDS
+- Minimum 16 kHz sample rate.
+- Duration must be between 30 seconds and 5 minutes.
+- No excessive background noise. SNR must be adequate for clear transcription.
+- Language must be English, Hindi, or any of the 22 scheduled languages of India.
+
+3.3 AUDIO REJECTION CRITERIA
+- Customer name in audio does not match KYC documents.
+- Consent statement incomplete (missing any of the mandatory elements).
+- Audio quality too poor to transcribe accurately.
+- Evidence of coached or scripted consent (multiple re-takes detected).
+- Duration less than 20 seconds.
+
+========================================================
+SECTION 4: DIGITAL ONBOARDING SPECIFIC RULES (V-CIP)
+========================================================
+
+4.1 VIDEO-BASED CUSTOMER IDENTIFICATION PROCESS (V-CIP)
+- Applicable for accounts opened remotely (without branch visit).
+- Requires live video interaction between bank official and customer.
+- Aadhaar OTP-based e-KYC is mandatory for V-CIP.
+- XML data from UIDAI must be verified in real-time.
+- Geo-tagging of the video session is required.
+
+4.2 LIVENESS CHECKS
+- System must perform PAD (Presentation Attack Detection) to prevent spoofing.
+- Customer must perform random head movements or read a random number.
+
+========================================================
+SECTION 5: RISK CLASSIFICATION
+========================================================
+
+5.1 LOW RISK
+- Salaried employees of listed companies.
+- Government employees.
+- Pensioners with regular pension income.
+- Students with parent/guardian as co-applicant.
+
+5.2 MEDIUM RISK
+- Self-employed professionals (doctors, lawyers, CAs).
+- Proprietorships with documented income.
+- SME businesses with 2+ years track record.
+
+5.3 HIGH RISK (Enhanced Due Diligence Required)
+- PEPs and their family members (up to 2nd degree).
+- Non-face-to-face accounts.
+- Accounts from high-risk jurisdictions.
+- Charitable organisations and NGOs.
+- Accounts with unusually high transaction volumes relative to profile.
+- Accounts operated by Power of Attorney holders.
+
+5.4 ENHANCED DUE DILIGENCE (EDD) PROCESS
+- Senior Management approval required.
+- Source of funds declaration mandatory.
+- Enhanced ongoing monitoring (quarterly review vs annual for normal accounts).
+- In-person verification (IPV) mandatory regardless of V-CIP completion.
+
+========================================================
+SECTION 6: DATA RETENTION & COMPLIANCE
+========================================================
+
+6.1 RETENTION PERIOD
+- All KYC documents must be retained for a minimum of 5 years after account closure.
+- Transaction records must be retained for 10 years as per PMLA 2002.
+- Audio consent recordings must be retained for minimum 10 years.
+
+6.2 PERIODIC UPDATE
+- Low Risk Customers: KYC update every 10 years.
+- Medium Risk Customers: KYC update every 8 years.
+- High Risk Customers: KYC update every 2 years.
+
+6.3 REPORTING OBLIGATIONS
+- Suspicious Transaction Reports (STR) must be filed with FIU-IND within 7 days.
+- Cash Transaction Reports (CTR) for transactions ≥ INR 10 Lakh must be filed monthly.
+- Non-Profit Organisation Transaction Reports (NTR) for all transactions.
